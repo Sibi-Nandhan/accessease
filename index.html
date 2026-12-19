@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AccessEase | குரல் உதவியாளர்</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- One giant tap target: works for blind users (screen reader announces the label) -->
+<div id="start" class="start" role="button" tabindex="0"
+     aria-label="தொடங்க திரையில் எங்கேயும் தட்டுங்கள். Tap anywhere to start.">
+    <div class="start-orb">🎙</div>
+    <h1>தொடங்க திரையில்<br>எங்கேயும் தட்டுங்கள்</h1>
+    <p>Tap anywhere to start</p>
+    <span class="brand">Access<span>Ease</span></span>
+</div>
+
+<main id="app" class="app" hidden>
+    <header class="topbar">
+        <span class="brand">Access<span>Ease</span></span>
+        <button id="restart" class="ghost" aria-label="Start again">↻</button>
+    </header>
+
+    <section class="stage">
+        <div id="orb" class="orb" aria-hidden="true"><span></span></div>
+        <p id="state" class="state" aria-live="polite"></p>
+        <p id="caption" class="caption" aria-live="polite"></p>
+        <p id="you" class="you"></p>
+    </section>
+
+    <section id="cards" class="cards"></section>
+
+    <details class="helper">
+        <summary>Helper mode · testing without a microphone</summary>
+        <input id="helperText" type="text" placeholder="Type what the person would say, then press Enter">
+    </details>
+
+    <footer>Demo only · hospital information may be out of date · no real booking is made</footer>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
